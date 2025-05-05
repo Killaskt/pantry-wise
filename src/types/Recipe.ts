@@ -1,9 +1,4 @@
-export interface Recipe {
-  id: string; // Or number
-  name: string;
-  ingredients: { name: string; quantity: number; unit: string }[];
-  instructions: string[];
-  cuisine?: string;
-  dietaryRestrictions?: string[]; // e.g., ['vegan', 'gluten-free']
-  // Add other relevant fields like prep time, cook time, image URL, etc.
+// Simplified type to hold the raw recipe string from the API
+export interface RecipeResponse {
+  recipe: string;
 }
